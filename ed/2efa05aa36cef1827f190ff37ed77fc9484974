@@ -1,0 +1,19 @@
+configs/electron.yaml
+  s_9feda4896ea6dc::t_3ca3d1834eae63 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ed2efa05aa36cef1827f190ff37ed77fc9484974",
+  "prompts": {},
+  "sessions": {
+    "s_9feda4896ea6dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c8225a33-8cb9-4f6b-ae96-5c181d829d1e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "farazmsiddiqi <farazs27@gmail.com>"
+    }
+  }
+}
