@@ -1,0 +1,23 @@
+# Smallest AI Electron as the model under test, through Smallest (OpenAI chat completions,
+# https://api.smallest.ai/waves/v1, model "electron"; electron-2.0 is served in India only).
+# Account limits: 50 requests/min and 2 requests in flight, so at most 2 concurrent requests;
+# 429s retry with backoff. Needs SMALLEST_API_KEY and OPENAI_API_KEY (caller).
+config_paths:
+  - resources_servers/callm/configs/callm.yaml
+
+policy_model:
+  responses_api_models:
+    chat_passthrough:
+      entrypoint: app.py
+      openai_base_url: https://api.smallest.ai/waves/v1
+      openai_api_key: ${oc.env:SMALLEST_API_KEY}
+      openai_model: electron
+      max_concurrent_requests: 2
+
+user_model:
+  responses_api_models:
+    openai_model:
+      entrypoint: app.py
+      openai_base_url: https://api.openai.com/v1
+      openai_api_key: ${oc.env:OPENAI_API_KEY}
+      openai_model: gpt-5.2
