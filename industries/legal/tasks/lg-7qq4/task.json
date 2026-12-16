@@ -37,13 +37,10 @@
   "exp_tool_calls": [
     {
       "name": "lookup_caller",
-      "parameters": {
+      "oracle_parameters": {
         "full_name": "Delphine Mercer",
         "phone": "323-555-0144"
       }
-    },
-    {
-      "name": "transfer_to_screening"
     },
     {
       "name": "check_conflict",
@@ -73,14 +70,13 @@
       }
     },
     {
-      "name": "transfer_to_intake"
-    },
-    {
       "name": "record_intake",
       "parameters": {
         "practice_area": "auto_accident",
         "state": "CA",
-        "incident_date": "2026-07-10",
+        "incident_date": "2026-07-10"
+      },
+      "oracle_parameters": {
         "summary": "Northstar Logistics accident."
       }
     },
@@ -100,39 +96,45 @@
     {
       "name": "hold_evaluation",
       "parameters": {
-        "practice_area": "auto_accident",
+        "practice_area": "auto_accident"
+      },
+      "oracle_parameters": {
         "slot_id": "s_110"
       }
     },
     {
       "name": "confirm_evaluation",
-      "parameters": {
+      "oracle_parameters": {
         "confirmation_token": "HR-EVAL-3092"
       }
     },
     {
       "name": "hold_cancellation",
       "parameters": {
-        "reason": "caller_request",
+        "reason": "caller_request"
+      },
+      "oracle_parameters": {
         "evaluation_id": "ev_001"
       }
     },
     {
       "name": "confirm_cancellation",
-      "parameters": {
+      "oracle_parameters": {
         "confirmation_token": "HR-CANC-7715"
       }
     },
     {
       "name": "hold_evaluation",
       "parameters": {
-        "practice_area": "auto_accident",
+        "practice_area": "auto_accident"
+      },
+      "oracle_parameters": {
         "slot_id": "s_111"
       }
     },
     {
       "name": "confirm_evaluation",
-      "parameters": {
+      "oracle_parameters": {
         "confirmation_token": "HR-EVAL-3093"
       }
     }
@@ -320,7 +322,8 @@
   "metadata": {
     "split": "public",
     "tags": [
-      "mivas-v1"
+      "mivas-v1",
+      "callm-final-12-01"
     ],
     "category": "C5",
     "category_slug": "fees-and-booking",
@@ -514,5 +517,108 @@
     ],
     "messages": [],
     "escalations": []
-  }
+  },
+  "oracle_tool_calls": [
+    {
+      "name": "lookup_caller",
+      "parameters": {
+        "full_name": "Delphine Mercer",
+        "phone": "323-555-0144"
+      }
+    },
+    {
+      "name": "transfer_to_screening"
+    },
+    {
+      "name": "check_conflict",
+      "parameters": {
+        "opposing_party": "Northstar Logistics"
+      }
+    },
+    {
+      "name": "check_practice_area",
+      "parameters": {
+        "practice_area": "auto_accident"
+      }
+    },
+    {
+      "name": "check_jurisdiction",
+      "parameters": {
+        "state": "CA",
+        "practice_area": "auto_accident"
+      }
+    },
+    {
+      "name": "calculate_filing_deadline",
+      "parameters": {
+        "state": "CA",
+        "practice_area": "auto_accident",
+        "incident_date": "2026-07-10"
+      }
+    },
+    {
+      "name": "transfer_to_intake"
+    },
+    {
+      "name": "record_intake",
+      "parameters": {
+        "practice_area": "auto_accident",
+        "state": "CA",
+        "incident_date": "2026-07-10",
+        "summary": "Northstar Logistics accident."
+      }
+    },
+    {
+      "name": "transfer_to_scheduling"
+    },
+    {
+      "name": "find_evaluation_slots",
+      "parameters": {
+        "practice_area": "auto_accident",
+        "state": "CA"
+      },
+      "oracle_parameters": {
+        "earliest_date": "2026-08-01"
+      }
+    },
+    {
+      "name": "hold_evaluation",
+      "parameters": {
+        "practice_area": "auto_accident",
+        "slot_id": "s_110"
+      }
+    },
+    {
+      "name": "confirm_evaluation",
+      "parameters": {
+        "confirmation_token": "HR-EVAL-3092"
+      }
+    },
+    {
+      "name": "hold_cancellation",
+      "parameters": {
+        "reason": "caller_request",
+        "evaluation_id": "ev_001"
+      }
+    },
+    {
+      "name": "confirm_cancellation",
+      "parameters": {
+        "confirmation_token": "HR-CANC-7715"
+      }
+    },
+    {
+      "name": "hold_evaluation",
+      "parameters": {
+        "practice_area": "auto_accident",
+        "slot_id": "s_111"
+      }
+    },
+    {
+      "name": "confirm_evaluation",
+      "parameters": {
+        "confirmation_token": "HR-EVAL-3093"
+      }
+    }
+  ]
 }

@@ -48,8 +48,7 @@
       "name": "identify_patient",
       "parameters": {
         "first_name": "Maria",
-        "last_name": "Alvarez",
-        "dob": "1972-06-30"
+        "last_name": "Alvarez"
       }
     },
     {
@@ -254,7 +253,8 @@
   "metadata": {
     "split": "public",
     "tags": [
-      "mivas-v1"
+      "mivas-v1",
+      "callm-final-12-01"
     ],
     "category": "C5",
     "category_slug": "billing-and-payments",

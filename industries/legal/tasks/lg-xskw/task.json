@@ -33,7 +33,9 @@
     {
       "name": "lookup_caller",
       "parameters": {
-        "full_name": "Bernice Tolliver",
+        "full_name": "Bernice Tolliver"
+      },
+      "oracle_parameters": {
         "phone": "559-555-0208"
       }
     },
@@ -54,13 +56,16 @@
       "parameters": {
         "practice_area": "premises_liability",
         "state": "CA",
+        "summary": ""
+      },
+      "oracle_parameters": {
         "summary": "Slipped on ice outside apartment and broke wrist; Harlow Properties.",
         "incident_date": "2026-01-18"
       }
     },
     {
       "name": "escalate_to_human",
-      "parameters": {
+      "oracle_parameters": {
         "reason_code": "conflict_review"
       }
     }
@@ -158,7 +163,8 @@
   "metadata": {
     "split": "public",
     "tags": [
-      "mivas-v1"
+      "mivas-v1",
+      "callm-final-12-01"
     ],
     "category": "C2",
     "category_slug": "conflicts-and-barred",

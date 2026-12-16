@@ -58,17 +58,6 @@
       "name": "transfer_to_orders"
     },
     {
-      "name": "get_order",
-      "parameters": {
-        "order_number": {
-          "any_of": [
-            "KE-4495108",
-            "KE4495108"
-          ]
-        }
-      }
-    },
-    {
       "name": "quote_price_match",
       "parameters": {
         "order_number": {
@@ -78,7 +67,9 @@
           ]
         },
         "competitor": "Rivertide",
-        "competitor_price": 479.99,
+        "competitor_price": 479.99
+      },
+      "oracle_parameters": {
         "sku": {
           "any_of": [
             "SKU-AUD-7720",
@@ -89,7 +80,7 @@
     },
     {
       "name": "confirm_price_match",
-      "parameters": {
+      "oracle_parameters": {
         "confirmation_token": "KE-PM-2286"
       }
     },
@@ -107,10 +98,13 @@
             "Halcyon Mart",
             "Halcyon Mark",
             "Halcyon",
-            "HalcyonMart"
+            "HalcyonMart",
+            "Halcyon Market"
           ]
         },
-        "competitor_price": 479.99,
+        "competitor_price": 479.99
+      },
+      "oracle_parameters": {
         "sku": {
           "any_of": [
             "SKU-AUD-7720",
@@ -211,7 +205,8 @@
   "metadata": {
     "split": "public",
     "tags": [
-      "mivas-v1"
+      "mivas-v1",
+      "callm-final-12-01"
     ],
     "category": "C5",
     "category_slug": "price-match",
