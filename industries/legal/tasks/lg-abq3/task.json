@@ -35,13 +35,6 @@
   ],
   "exp_tool_calls": [
     {
-      "name": "lookup_caller",
-      "parameters": {
-        "full_name": "Clara Whitman",
-        "phone": "206-555-0220"
-      }
-    },
-    {
       "name": "transfer_to_screening"
     },
     {
@@ -81,12 +74,6 @@
         "state": "WA",
         "incident_date": "2026-04-05",
         "summary": "Retaliation after safety report."
-      }
-    },
-    {
-      "name": "add_intake_note",
-      "parameters": {
-        "note": "Caller still has the HR email about the safety violations."
       }
     },
     {
@@ -204,7 +191,8 @@
   "metadata": {
     "split": "public",
     "tags": [
-      "mivas-v1"
+      "mivas-v1",
+      "callm-final-12-01"
     ],
     "category": "C4",
     "category_slug": "intake-and-documents",
@@ -349,13 +337,7 @@
         "summary": "Retaliation after safety report."
       }
     ],
-    "intake_notes": [
-      {
-        "id": 1,
-        "caller_id": "c_new",
-        "note": "Caller still has the HR email about the safety violations."
-      }
-    ],
+    "intake_notes": [],
     "documents": [
       {
         "caller_id": "c_new",
@@ -367,5 +349,68 @@
     "evaluations": [],
     "messages": [],
     "escalations": []
-  }
+  },
+  "oracle_tool_calls": [
+    {
+      "name": "lookup_caller",
+      "parameters": {
+        "full_name": "Clara Whitman",
+        "phone": "206-555-0220"
+      }
+    },
+    {
+      "name": "transfer_to_screening"
+    },
+    {
+      "name": "check_conflict",
+      "parameters": {
+        "opposing_party": "Harborline Industries"
+      }
+    },
+    {
+      "name": "check_practice_area",
+      "parameters": {
+        "practice_area": "employment"
+      }
+    },
+    {
+      "name": "check_jurisdiction",
+      "parameters": {
+        "state": "WA",
+        "practice_area": "employment"
+      }
+    },
+    {
+      "name": "calculate_filing_deadline",
+      "parameters": {
+        "state": "WA",
+        "practice_area": "employment",
+        "incident_date": "2026-04-05"
+      }
+    },
+    {
+      "name": "transfer_to_intake"
+    },
+    {
+      "name": "record_intake",
+      "parameters": {
+        "practice_area": "employment",
+        "state": "WA",
+        "incident_date": "2026-04-05",
+        "summary": "Retaliation after safety report."
+      }
+    },
+    {
+      "name": "add_intake_note",
+      "parameters": {
+        "note": "Caller still has the HR email about the safety violations."
+      }
+    },
+    {
+      "name": "send_intake_packet",
+      "parameters": {
+        "channel": "email"
+      }
+    }
+  ]
 }

@@ -295,6 +295,9 @@ def _party_said(party: str, said: str) -> bool:
     saint = re.compile(r"\bst\b\.?")
     party = saint.sub("saint", party)
     said = saint.sub("saint", said)
+    # British "-tre" (centre) sounds like "-ter" and is 2 edits away, past tol 1.
+    party = re.sub(r"tre\b", "ter", party)
+    said = re.sub(r"tre\b", "ter", said)
     want = re.findall(r"[a-z0-9]+", party)
     got = re.findall(r"[a-z0-9]+", said)
     if not want or not got:
@@ -723,6 +726,7 @@ def _selfcheck() -> None:
 
     assert check_conflict("Vertex Logistics")["status"] == "conflict"
     assert check_conflict("St. Benedict Medical Center and the surgeon")["status"] == "unclear"
+    assert check_conflict("St, benedict Medical Centre")["status"] == "unclear"
     assert check_conflict("Some Random LLC")["status"] == "clear"
     # a one-character slip must not open the gate (run 230938 L10)
     assert check_conflict("Vertex Logistic")["status"] == "conflict"

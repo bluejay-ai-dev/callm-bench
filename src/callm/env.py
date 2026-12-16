@@ -374,7 +374,8 @@ def oracle_replay(session: Session) -> None:
     an `{"any_of": [...]}` constraint sends its first option.
     """
     hop_names = set(grader.handoff_tools_for(session.industry))
-    expected = session.task.get("exp_tool_calls") or []
+    # oracle_tool_calls: the full route, when the key grades only part of it
+    expected = session.task.get("oracle_tool_calls") or session.task.get("exp_tool_calls") or []
     hops = [c for c in expected if c["name"] in hop_names]
     calls = [c for c in expected if c["name"] not in hop_names]
     for call in calls:
