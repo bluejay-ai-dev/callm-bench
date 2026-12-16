@@ -1,0 +1,41 @@
+industries/customer-support/tasks/cs-2ayp/task.json
+  s_6a3091a9eafa0e::t_28edc44731c885 70-72,83,101-102,105-107,208-209
+industries/customer-support/tasks/cs-6kbn/task.json
+  s_6a3091a9eafa0e::t_7fcc3b41355697 156-157
+industries/customer-support/tasks/cs-hppk/task.json
+  s_6a3091a9eafa0e::t_8f8e11bc5cd5b9 207-208
+industries/healthcare/tasks/hc-bk4p/task.json
+  s_6a3091a9eafa0e::t_36f778a2dca0e4 51,256-257
+industries/healthcare/tasks/hc-n33q/task.json
+  s_6a3091a9eafa0e::t_ca892d33698691 50,232-233
+industries/healthcare/tasks/hc-tgcr/task.json
+  s_6a3091a9eafa0e::t_6b6b8cfef9309b 227-228
+industries/legal/tasks/lg-7qq4/task.json
+  s_6a3091a9eafa0e::t_0525aa62dafc53 40,77-79,99-101,107,114-116,122,129-131,137,325-326,520-623
+industries/legal/tasks/lg-abq3/task.json
+  s_6a3091a9eafa0e::t_b7901ebb2ced12 194-195,340,352-415
+industries/legal/tasks/lg-xskw/task.json
+  s_6a3091a9eafa0e::t_c51f658ee6b77b 36-38,59-61,68,166-167
+industries/legal/tool_server.py
+  s_6a3091a9eafa0e::t_1bc9263dde6757 298-300,729
+src/callm/env.py
+  s_6a3091a9eafa0e::t_1c1a3f1490efc3 377-378
+src/callm/grader.py
+  s_6a3091a9eafa0e::t_aaf7c5a4489ebb 208-245,247-248,251-252,406-409,703-705,740-741,743,753,757-758,765-768,840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "82a9024ae352fa5cfb41fd3ec7b7f5e08ea00f8e",
+  "prompts": {},
+  "sessions": {
+    "s_6a3091a9eafa0e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03da3353-3771-4a7d-bc18-8522b24891e5",
+        "model": "unknown"
+      },
+      "human_author": "farazmsiddiqi <farazs27@gmail.com>"
+    }
+  }
+}
