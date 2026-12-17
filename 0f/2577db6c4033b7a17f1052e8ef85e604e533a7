@@ -1,0 +1,14 @@
+src/callm/grader.py
+  h_bbe1a3ca680b9f 256-258,270-274,301-302,715-716
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f2577db6c4033b7a17f1052e8ef85e604e533a7",
+  "prompts": {},
+  "humans": {
+    "h_bbe1a3ca680b9f": {
+      "author": "farazmsiddiqi <farazs27@gmail.com>"
+    }
+  }
+}
